@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1798310965,
+    "type": "UNOFFICIAL",
+    "version": "1.2",
+    "files": [
+      {
+        "filename": "JikkaOS-20261226-UNOFFICIAL-samurai.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "sha256": "49dabe8b0a207b3f02a7b5169b269bf3d2bcf13b572f2c4dc0d0d6a79ba4929f",
+        "size": 2458753182,
+        "url": "https://sourceforge.net/projects/jikka-os/files/samurai/v1.2/JikkaOS-20261226-UNOFFICIAL-samurai.zip/download"
+      }
+    ]
+  }
+]
