@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JikkaOS: Android 17 for Realme X2 Pro</title>
+  <meta name="description" content="JikkaOS 1.2 is a custom Android 17 ROM for Realme X2 Pro (samurai) with built-in Adreno 640 Vulkan 1.4, undervolted kernel tuning, hardware 64MP capture, and Jikka Hub.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img src="assets/logo.png" alt="JikkaOS emblem" width="34" height="34">
+        <span>JikkaOS</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#screens">Screens</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#specs">Specs</a></li>
+          <li><a href="#download">Download</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#download">Download v1.2</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Android 17 tuned for Realme X2 Pro.</h1>
+          <p class="hero-lead">Adreno 640 Vulkan 1.4, undervolted kernel tuning, and hardware 64MP capture.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download">Download v1.2 (2.29 GB)</a>
+            <a class="btn btn-secondary" href="https://github.com/jikka-os" target="_blank" rel="noopener">View source</a>
+          </div>
+        </div>
+        <div class="hero-stage">
+          <div class="phone-shot">
+            <img src="assets/screens/home.png" alt="JikkaOS home screen with Liquid Ruby AMOLED wallpaper" width="540" height="1200">
+          </div>
+          <div class="phone-shot phone-shot--offset">
+            <img src="assets/screens/realme_settings.png" alt="Realme Settings showing 64MP Pro Capture, Kernel and Performance controls, and live battery wattage telemetry" width="540" height="1200">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screens">
+      <div class="container">
+        <div class="section-head">
+          <h2>Captured on hardware</h2>
+          <p>Unedited screenshots straight from a Realme X2 Pro running JikkaOS 1.2.</p>
+        </div>
+        <div class="screens-grid">
+          <figure class="screen-item">
+            <div class="screen-frame">
+              <img src="assets/screens/home.png" alt="JikkaOS home screen" loading="lazy">
+            </div>
+            <figcaption>Home screen with Liquid Ruby</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <div class="screen-frame">
+              <img src="assets/screens/quick_settings.png" alt="JikkaOS crimson Quick Settings panel" loading="lazy">
+            </div>
+            <figcaption>Crimson glass Quick Settings</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <div class="screen-frame">
+              <img src="assets/screens/jikka_hub.png" alt="JikkaOS Settings and Jikka Hub" loading="lazy">
+            </div>
+            <figcaption>Settings and Jikka Hub</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <div class="screen-frame">
+              <img src="assets/screens/realme_settings.png" alt="Realme Settings Kernel and Performance section" loading="lazy">
+            </div>
+            <figcaption>Kernel, GPU, and 64MP hub</figcaption>
+          </figure>
+          <figure class="screen-item">
+            <div class="screen-frame">
+              <img src="assets/screens/about_phone.png" alt="About phone showing Android 17 on Realme X2 Pro" loading="lazy">
+            </div>
+            <figcaption>About Realme X2 Pro</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Engineered past stock</h2>
+          <p>Every subsystem on Snapdragon 855+ pushed to modern Android 17 standards without sacrificing daily stability.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-block">
+            <h3>Adreno 640 Vulkan 1.4 built in</h3>
+            <p>Ships OpenGL ES 3.2 V@0819.0.2 alongside 64-bit Mesa Turnip V32 Vulkan 1.4.0 directly in vendor, with zero Magisk modules required.</p>
+          </article>
+          <article class="feature-block">
+            <h3>Tuned 4.14.357-openela kernel</h3>
+            <p>Safe 1-step GPU undervolt across 345 to 675 MHz, native EROFS and exFAT, Google TCP BBR default, ZSTD ZRAM, Cgroup Freezer, and WireGuard.</p>
+          </article>
+          <article class="feature-block">
+            <h3>Realme Settings command center</h3>
+            <p>Switch GPU power profiles, system performance mode, Standby Wakelock Blocker, TCP algorithm, AW8697 haptic gain, AMOLED color profiles, HDR10, DC-Dimming, and live charging wattage.</p>
+          </article>
+          <article class="feature-block">
+            <h3>LMC 8.4 and true 64MP capture</h3>
+            <p>LMC 8.4 R18F1 Snapcam replaces the default camera with Ultrawide and 2x Telephoto presets, paired with hardware 9280x6944 QCFA remosaic capture.</p>
+          </article>
+          <article class="feature-block">
+            <h3>Dolby Atmos and HD Bluetooth</h3>
+            <p>Includes Lunaris Dolby Atmos equalizer and hardware Bluetooth A2DP offload supporting aptX, aptX HD, aptX Adaptive, AAC, and LDAC.</p>
+          </article>
+          <article class="feature-block">
+            <h3>AMOLED visual pack</h3>
+            <p>Slow-breathing mirrored KK boot animation, Jikka Hub customization suite, iOS default lockscreen clock, and 24 crisp 1080x2400 Hyprland and AMOLED wallpapers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="specs">
+      <div class="container">
+        <div class="section-head">
+          <h2>Build specification</h2>
+          <p>Verified live on Realme X2 Pro (RMX1931).</p>
+        </div>
+        <table class="spec-table">
+          <tbody>
+            <tr>
+              <th scope="row">Device</th>
+              <td>Realme X2 Pro (samurai / RMX1931)</td>
+            </tr>
+            <tr>
+              <th scope="row">Android base</th>
+              <td>Android 17 (Resurrected Remix 17.0 / LineageOS 24.0)</td>
+            </tr>
+            <tr>
+              <th scope="row">JikkaOS release</th>
+              <td>v1.2 (2026-12-26)</td>
+            </tr>
+            <tr>
+              <th scope="row">Kernel</th>
+              <td>Linux 4.14.357-openela-perf+ (EROFS, exFAT, BBR, ZSTD ZRAM, GPU UV, Wakelock Blocker)</td>
+            </tr>
+            <tr>
+              <th scope="row">GPU drivers</th>
+              <td>Adreno 640 OpenGL ES 3.2 V@0819.0.2 and Mesa Turnip V32 Vulkan 1.4.0</td>
+            </tr>
+            <tr>
+              <th scope="row">Included apps</th>
+              <td>Lean GApps (Play Store), LMC 8.4 Snapcam, Realme Settings, Dolby Atmos, MKM, ApexCore, DeviceInsight</td>
+            </tr>
+            <tr>
+              <th scope="row">Package size</th>
+              <td>2.29 GB (signed with private JikkaOS release keys)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="container">
+        <div class="section-head">
+          <h2>Download and install</h2>
+          <p>Flash over Lineage Recovery via ADB sideload, signed with private keys for direct dirty updates.</p>
+        </div>
+        <div class="download-grid">
+          <div class="download-box">
+            <h3>JikkaOS v1.2 for samurai</h3>
+            <p class="download-meta">JikkaOS-20261226-UNOFFICIAL-samurai.zip (2.29 GB)</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://sourceforge.net/projects/jikka-os/files/samurai/v1.2/" target="_blank" rel="noopener">Download on SourceForge</a>
+              <a class="btn btn-secondary" href="https://github.com/jikka-os/releases" target="_blank" rel="noopener">GitHub Releases</a>
+            </div>
+            <div class="sha-row">
+              <code id="sha256">49dabe8b0a207b3f02a7b5169b269bf3d2bcf13b572f2c4dc0d0d6a79ba4929f</code>
+              <button class="btn btn-secondary btn-sm" type="button" id="copySha">Copy SHA-256</button>
+            </div>
+          </div>
+
+          <div>
+            <ol class="flash-steps">
+              <li><strong>Flash recovery:</strong> Boot into fastboot and run <code>fastboot flash recovery recovery.img</code> from the release folder.</li>
+              <li><strong>Format data (first install):</strong> Boot into recovery and select <strong>Factory reset</strong>, then <strong>Format data/factory reset</strong>. Skip this step when updating from an earlier JikkaOS build.</li>
+              <li><strong>Sideload ROM:</strong> Select <strong>Apply update</strong>, choose <strong>Apply from ADB</strong>, and run <code>adb sideload JikkaOS-20261226-UNOFFICIAL-samurai.zip</code>.</li>
+              <li><strong>Reboot:</strong> Optionally sideload Magisk v31.1, then select <strong>Reboot system now</strong>.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="#">
+          <img src="assets/logo.png" alt="JikkaOS emblem" width="28" height="28">
+          <span>JikkaOS</span>
+        </a>
+        <p class="footer-note">Built on Resurrected Remix 17.0 and LineageOS 24.0. Maintained by jica.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/jikka-os" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://sourceforge.net/projects/jikka-os/files/samurai/" target="_blank" rel="noopener">SourceForge</a></li>
+        <li><a href="https://github.com/jikka-os/jikkaos_manifest" target="_blank" rel="noopener">Manifest</a></li>
+        <li><a href="https://github.com/jikka-os/releases" target="_blank" rel="noopener">Releases</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const copyBtn = document.getElementById('copySha');
+    const shaEl = document.getElementById('sha256');
+    if (copyBtn && shaEl) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(shaEl.textContent.trim());
+          copyBtn.textContent = 'Copied';
+          setTimeout(() => { copyBtn.textContent = 'Copy SHA-256'; }, 2000);
+        } catch {
+          copyBtn.textContent = 'Select to copy';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
