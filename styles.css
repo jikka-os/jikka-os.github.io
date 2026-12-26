@@ -1,4 +1,4 @@
-/* hallmark: v2.0.0 | theme: custom-jikkaos | genre: atmospheric | shape: showcase | signature: real-x2pro-screens */
+/* hallmark · v2.0.0 · theme: custom-jikkaos · genre: atmospheric · shape: showcase · signature: real-x2pro-screens */
 /* critique: Obsidian AMOLED surface with crimson accent, Syne display and Instrument Sans body, zero nested cards, real ADB captures from Realme X2 Pro. */
 
 :root {
@@ -11,9 +11,9 @@
   --ink: #f3f1ed;
   --ink-muted: #a3a1ad;
   --ink-subtle: #767482;
-  --accent: #e02437;
-  --accent-hover: #f23548;
-  --accent-active: #c41c2d;
+  --accent: #c81d2f;
+  --accent-hover: #df2437;
+  --accent-active: #ab1626;
   --accent-ink: #fff6f7;
   --font-display: 'Syne', 'Space Grotesk', system-ui, -apple-system, sans-serif;
   --font-body: 'Instrument Sans', system-ui, -apple-system, sans-serif;
