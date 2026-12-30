@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JikkaOS: Android 17 for Realme X2 Pro</title>
-  <meta name="description" content="JikkaOS 1.2 is a custom Android 17 ROM for Realme X2 Pro (samurai) with built-in Adreno 640 Vulkan 1.4, undervolted kernel tuning, hardware 64MP capture, and Jikka Hub.">
+  <meta name="description" content="JikkaOS 2.0 Alpha is a custom Android 17 ROM for Realme X2 Pro (samurai) powered by Mainline Linux 6.17 (Kernel v6), Mesa Turnip Vulkan, SuperVOOC 50W, and JikkaOS Updater.">
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +26,7 @@
           <li><a href="#download">Download</a></li>
         </ul>
       </nav>
-      <a class="btn btn-primary btn-sm" href="#download">Download v1.2</a>
+      <a class="btn btn-primary btn-sm" href="#download">Download v2.0 Alpha</a>
     </div>
   </header>
 
@@ -35,9 +35,9 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <h1>Android 17 tuned for Realme X2 Pro.</h1>
-          <p class="hero-lead">Adreno 640 Vulkan 1.4, undervolted kernel tuning, and hardware 64MP capture.</p>
+          <p class="hero-lead">Mainline Linux 6.17 (Kernel v6), Mesa Turnip Vulkan, Adreno 640 DDR scaling, and SuperVOOC 50W.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#download">Download v1.2 (2.29 GB)</a>
+            <a class="btn btn-primary" href="#download">Download v2.0 Alpha (2.34 GB)</a>
             <a class="btn btn-secondary" href="https://github.com/jikka-os" target="_blank" rel="noopener">View source</a>
           </div>
         </div>
@@ -146,23 +146,27 @@
             </tr>
             <tr>
               <th scope="row">JikkaOS release</th>
-              <td>v1.2 (2026-12-26)</td>
+              <td>v2.0 Alpha (2026-12-30)</td>
             </tr>
             <tr>
               <th scope="row">Kernel</th>
-              <td>Linux 4.14.357-openela-perf+ (EROFS, exFAT, BBR, ZSTD ZRAM, GPU UV, Wakelock Blocker)</td>
+              <td>Mainline Linux 6.17 ThinLTO (CPU7 2.96 GHz, Adreno 640 DDR BCM scaling + UV, SuperVOOC 50W, BQ28Z610 2S gauge, BBR, LZ4 ZRAM)</td>
             </tr>
             <tr>
-              <th scope="row">GPU drivers</th>
-              <td>Adreno 640 OpenGL ES 3.2 V@0819.0.2 and Mesa Turnip V32 Vulkan 1.4.0</td>
+              <th scope="row">GPU &amp; Display</th>
+              <td>Mesa Turnip Vulkan 1.3 + DRM/KMS HWC3, seamless 60 Hz / 90 Hz AMOLED switching, live RealmeParts FPS overlay</td>
             </tr>
             <tr>
               <th scope="row">Included apps</th>
-              <td>Lean GApps (Play Store), LMC 8.4 Snapcam, Realme Settings, Dolby Atmos, MKM, ApexCore, DeviceInsight</td>
+              <td>Lean GApps (Play Store), Aperture (default camera) + LMC 8.4 Snapcam (0.6x/1x/2x), JikkaOS Updater, Realme Settings, Dolby Atmos</td>
+            </tr>
+            <tr>
+              <th scope="row">Benchmarks (verified)</th>
+              <td>Geekbench 6.7.1: 1022 SC / 2816 MC (peak 64.7°C) · Turnip Vulkan 1.3: 282.4 GFLOPS sustained (38.4°C, 0% throttle) · Syscall latency: 0.484 µs (7.07× faster)</td>
             </tr>
             <tr>
               <th scope="row">Package size</th>
-              <td>2.29 GB (signed with private JikkaOS release keys)</td>
+              <td>2.34 GB (whole-file signed; dirty-flashable over JikkaOS 1.2)</td>
             </tr>
           </tbody>
         </table>
@@ -177,14 +181,14 @@
         </div>
         <div class="download-grid">
           <div class="download-box">
-            <h3>JikkaOS v1.2 for samurai</h3>
-            <p class="download-meta">JikkaOS-20261226-UNOFFICIAL-samurai.zip (2.29 GB)</p>
+            <h3>JikkaOS v2.0 Alpha for samurai</h3>
+            <p class="download-meta">JikkaOS-2.0-Alpha-20261230-samurai.zip (2.34 GB)</p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="https://sourceforge.net/projects/jikka-os/files/samurai/v1.2/" target="_blank" rel="noopener">Download on SourceForge</a>
+              <a class="btn btn-primary" href="https://sourceforge.net/projects/jikka-os/files/samurai/v2.0-alpha/" target="_blank" rel="noopener">Download on SourceForge</a>
               <a class="btn btn-secondary" href="https://github.com/jikka-os/releases" target="_blank" rel="noopener">GitHub Releases</a>
             </div>
             <div class="sha-row">
-              <code id="sha256">a48c2c57e2ab256dac8777f84dc329198aad211fd7c4e9274c7003d7619344e1</code>
+              <code id="sha256">709c8f9e81b3c1fe6fffa62544c24a201eaa598d0877704a9294c2c6d86d813e</code>
               <button class="btn btn-secondary btn-sm" type="button" id="copySha">Copy SHA-256</button>
             </div>
           </div>
@@ -192,8 +196,8 @@
           <div>
             <ol class="flash-steps">
               <li><strong>Flash recovery:</strong> Boot into fastboot and run <code>fastboot flash recovery recovery.img</code> from the release folder.</li>
-              <li><strong>Format data (first install):</strong> Boot into recovery and select <strong>Factory reset</strong>, then <strong>Format data/factory reset</strong>. Skip this step when updating from an earlier JikkaOS build.</li>
-              <li><strong>Sideload ROM:</strong> Select <strong>Apply update</strong>, choose <strong>Apply from ADB</strong>, and run <code>adb sideload JikkaOS-20261226-UNOFFICIAL-samurai.zip</code>.</li>
+              <li><strong>Format data (first install):</strong> Boot into recovery and select <strong>Factory reset</strong>, then <strong>Format data/factory reset</strong>. Skip this step when dirty-flashing over JikkaOS 1.2.</li>
+              <li><strong>Sideload ROM:</strong> Select <strong>Apply update</strong>, choose <strong>Apply from ADB</strong>, and run <code>adb sideload JikkaOS-2.0-Alpha-20261230-samurai.zip</code>.</li>
               <li><strong>Reboot:</strong> Optionally sideload Magisk v31.1, then select <strong>Reboot system now</strong>.</li>
             </ol>
             <p class="footer-note"><strong>Disclaimer:</strong> Flashing custom firmware voids your warranty and carries inherent risk. JikkaOS maintainers are not responsible for bricked devices, data loss, or hardware damage. Always back up your data before flashing.</p>

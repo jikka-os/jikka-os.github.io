@@ -1,5 +1,20 @@
 [
   {
+    "datetime": 1798620540,
+    "type": "UNOFFICIAL",
+    "version": "2.0-alpha",
+    "files": [
+      {
+        "filename": "JikkaOS-2.0-Alpha-20261230-samurai.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "sha256": "709c8f9e81b3c1fe6fffa62544c24a201eaa598d0877704a9294c2c6d86d813e",
+        "size": 2508293737,
+        "url": "https://sourceforge.net/projects/jikka-os/files/samurai/v2.0-alpha/JikkaOS-2.0-Alpha-20261230-samurai.zip/download"
+      }
+    ]
+  },
+  {
     "datetime": 1798312766,
     "type": "UNOFFICIAL",
     "version": "1.2",
