@@ -22,6 +22,7 @@
         <ul class="nav-links">
           <li><a href="#screens">Screens</a></li>
           <li><a href="#features">Features</a></li>
+          <li><a href="#benchmarks">Benchmarks</a></li>
           <li><a href="#specs">Specs</a></li>
           <li><a href="#download">Download</a></li>
         </ul>
@@ -56,7 +57,7 @@
       <div class="container">
         <div class="section-head">
           <h2>Captured on hardware</h2>
-          <p>Unedited screenshots straight from a Realme X2 Pro running JikkaOS 1.2.</p>
+          <p>Unedited screenshots straight from a Realme X2 Pro running JikkaOS 2.0 Alpha.</p>
         </div>
         <div class="screens-grid">
           <figure class="screen-item">
@@ -101,20 +102,20 @@
         </div>
         <div class="feature-grid">
           <article class="feature-block">
-            <h3>Adreno 640 Vulkan 1.4 built in</h3>
-            <p>Ships OpenGL ES 3.2 V@0819.0.2 alongside 64-bit Mesa Turnip V32 Vulkan 1.4.0 directly in vendor, with zero Magisk modules required.</p>
+            <h3>Mesa Turnip Vulkan 1.3 &amp; DRM HWC3</h3>
+            <p>Mainline DRM/KMS HWC3 display stack with seamless 60 Hz / 90 Hz Samsung AMOLED switching, live RealmeParts FPS overlay, and Turnip Vulkan 1.3 built in.</p>
           </article>
           <article class="feature-block">
-            <h3>Tuned 4.14.357-openela kernel</h3>
-            <p>Safe 1-step GPU undervolt across 345 to 675 MHz, native EROFS and exFAT, Google TCP BBR default, ZSTD ZRAM, Cgroup Freezer, and WireGuard.</p>
+            <h3>Mainline Linux 6.17 (Kernel v6)</h3>
+            <p>Clang 22 ThinLTO with unlocked 2.96 GHz prime core, Adreno 640 DDR BCM bandwidth scaling + safe `-1` corner undervolt, SuperVOOC 50W, real BQ28Z610 2S gauge, BBR, and LZ4 ZRAM.</p>
           </article>
           <article class="feature-block">
             <h3>Realme Settings command center</h3>
             <p>Switch GPU power profiles, system performance mode, Standby Wakelock Blocker, TCP algorithm, AW8697 haptic gain, AMOLED color profiles, HDR10, DC-Dimming, and live charging wattage.</p>
           </article>
           <article class="feature-block">
-            <h3>LMC 8.4 and true 64MP capture</h3>
-            <p>LMC 8.4 R18F1 Snapcam replaces the default camera with Ultrawide and 2x Telephoto presets, paired with hardware 9280x6944 QCFA remosaic capture.</p>
+            <h3>Aperture &amp; LMC 8.4 multi-lens camera</h3>
+            <p>Ships LineageOS Aperture alongside LMC 8.4 Snapcam with 10-bit 4-quad debayer, 0.6x Ultrawide, 1x Main, and 2x Telephoto support on mainline qcom-camss.</p>
           </article>
           <article class="feature-block">
             <h3>Dolby Atmos and HD Bluetooth</h3>
@@ -124,6 +125,117 @@
             <h3>AMOLED visual pack</h3>
             <p>Slow-breathing mirrored KK boot animation, Jikka Hub customization suite, iOS default lockscreen clock, and 24 crisp 1080x2400 Hyprland and AMOLED wallpapers.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="benchmarks">
+      <div class="container">
+        <div class="section-head">
+          <h2>Measured on silicon</h2>
+          <p>Verified hardware benchmarks on Realme X2 Pro (SM8150-AC) comparing stock 4.14 against JikkaOS 2.0 Alpha on Mainline Linux 6.17 (Kernel v6).</p>
+        </div>
+
+        <div class="bench-kpis">
+          <div class="bench-kpi">
+            <span class="bench-kpi-label">Geekbench 6.7.1 CPU</span>
+            <strong class="bench-kpi-value">1022 <span class="bench-kpi-sep">/</span> 2816</strong>
+            <span class="bench-kpi-meta">Single / Multi-Core · Peak 64.7°C · Battery 24.0°C</span>
+          </div>
+          <div class="bench-kpi">
+            <span class="bench-kpi-label">Turnip Vulkan 1.3 Compute</span>
+            <strong class="bench-kpi-value">282.4 <span class="bench-kpi-unit">GFLOPS</span></strong>
+            <span class="bench-kpi-meta">Sustained · 34.1°C → 38.4°C · 0.03% variance · 0% throttle</span>
+          </div>
+          <div class="bench-kpi">
+            <span class="bench-kpi-label">Kernel Syscall Latency</span>
+            <strong class="bench-kpi-value">0.484 <span class="bench-kpi-unit">µs</span></strong>
+            <span class="bench-kpi-meta">7.07× faster than 3.420 µs baseline (Clang 22 ThinLTO)</span>
+          </div>
+        </div>
+
+        <div class="bench-charts">
+          <div class="bench-panel">
+            <div class="bench-panel-head">
+              <h3>Geekbench 6.7.1 CPU</h3>
+              <span class="bench-hint">Higher is better</span>
+            </div>
+
+            <div class="bench-group">
+              <div class="bench-group-title">
+                <span>Single-Core</span>
+                <span class="bench-delta">+25.4%</span>
+              </div>
+              <div class="bench-row">
+                <span class="bench-label">JikkaOS 6.17 v6</span>
+                <div class="bench-track"><div class="bench-bar bench-bar--jikka" style="--w: 100%"></div></div>
+                <span class="bench-num bench-num--jikka">1022</span>
+              </div>
+              <div class="bench-row">
+                <span class="bench-label">Stock SD855+ (4.14)</span>
+                <div class="bench-track"><div class="bench-bar bench-bar--stock" style="--w: 79.7%"></div></div>
+                <span class="bench-num">815</span>
+              </div>
+            </div>
+
+            <div class="bench-group">
+              <div class="bench-group-title">
+                <span>Multi-Core</span>
+                <span class="bench-delta">+27.1%</span>
+              </div>
+              <div class="bench-row">
+                <span class="bench-label">JikkaOS 6.17 v6</span>
+                <div class="bench-track"><div class="bench-bar bench-bar--jikka" style="--w: 100%"></div></div>
+                <span class="bench-num bench-num--jikka">2816</span>
+              </div>
+              <div class="bench-row">
+                <span class="bench-label">Stock SD855+ (4.14)</span>
+                <div class="bench-track"><div class="bench-bar bench-bar--stock" style="--w: 78.7%"></div></div>
+                <span class="bench-num">2215</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bench-panel">
+            <div class="bench-panel-head">
+              <h3>Kernel Latency &amp; GPU Stability</h3>
+              <span class="bench-hint">Measured on 2a580689</span>
+            </div>
+
+            <div class="bench-group">
+              <div class="bench-group-title">
+                <span>Syscall Latency (Lower is better)</span>
+                <span class="bench-delta">7.07× faster</span>
+              </div>
+              <div class="bench-row">
+                <span class="bench-label">JikkaOS 6.17 v6</span>
+                <div class="bench-track"><div class="bench-bar bench-bar--jikka" style="--w: 14.2%"></div></div>
+                <span class="bench-num bench-num--jikka">0.484 µs</span>
+              </div>
+              <div class="bench-row">
+                <span class="bench-label">Stock 4.14 Baseline</span>
+                <div class="bench-track"><div class="bench-bar bench-bar--stock" style="--w: 100%"></div></div>
+                <span class="bench-num">3.420 µs</span>
+              </div>
+            </div>
+
+            <div class="bench-group">
+              <div class="bench-group-title">
+                <span>Adreno 640 Sustained Compute</span>
+                <span class="bench-delta">0% throttle</span>
+              </div>
+              <div class="bench-row">
+                <span class="bench-label">DDR BCM + -1 UV</span>
+                <div class="bench-track"><div class="bench-bar bench-bar--jikka" style="--w: 99.97%"></div></div>
+                <span class="bench-num bench-num--jikka">282.4 GF</span>
+              </div>
+              <div class="bench-row">
+                <span class="bench-label">Thermal Ceiling</span>
+                <div class="bench-track"><div class="bench-bar bench-bar--stock" style="--w: 48%"></div></div>
+                <span class="bench-num">38.4°C</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
